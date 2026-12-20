@@ -73,6 +73,9 @@ npm run dev
 - Frontend: Vercel
 - Backend: Render
 
+## 🌐 Live Demo
+https://snaplink-frontend-eight.vercel.app/
+
 ## 👩‍💻 Author
 
 **Srishti Sinha**
